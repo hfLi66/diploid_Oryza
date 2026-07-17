@@ -1,0 +1,13 @@
+[Input]
+treefile: ./QuIBL/3973_singcopy_gene.tree
+numdistributions: 2
+likelihoodthresh: 0.01
+numsteps: 10
+gradascentscalar: 0.5
+totaloutgroup: leer
+multiproc: True
+maxcores:1000
+
+
+[Output]
+OutputPath: ./Out.csv

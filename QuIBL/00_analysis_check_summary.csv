@@ -1,0 +1,7 @@
+"item","value"
+"number_of_species_tree_tips","13"
+"number_of_quibl_rows","660"
+"number_of_quibl_triplets","220"
+"loci_per_triplet_from_quibl_count_sum","3973"
+"number_of_gene_trees_in_original_file","3973"
+"BIC_threshold_used_deltaBIC_less_than","-10"

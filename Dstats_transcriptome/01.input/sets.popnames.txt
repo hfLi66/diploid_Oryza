@@ -1,0 +1,17 @@
+australiensis
+barthii
+brachyantha
+eichingeri
+glaberrima
+glumaepatula_A3
+granulata
+longistaminata_w11
+meridionalis
+meyeriana
+nivara
+officinalis
+Outgroup
+punctata
+rhizomatis
+rufipogon
+sativa

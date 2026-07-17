@@ -1,0 +1,72 @@
+==============================
+02.Dsuite_old_topology/old_fixed_topology_tree.txt
+==============================
+Columns:
+['P1', 'P2', 'P3', 'Dstatistic', 'Z-score', 'p-value', 'f4-ratio', 'BBAA', 'ABBA', 'BABA']
+Total trios: 560
+Significant trios, abs(Z) > 3: 148
+Proportion: 0.2642857142857143
+Mean D, all: 0.07056133430892857
+Mean absolute D, all: 0.07056133430892857
+Mean D, significant: 0.12139958040540541
+Mean absolute D, significant: 0.12139958040540541
+
+Top 20 by abs(Z):
+                P1            P2            P3  Dstatistic  Z-score      p-value  f4-ratio  BBAA  ABBA  BABA
+longistaminata_w11        sativa  meridionalis    0.237864  7.12816 1.017210e-12  0.095331  1744  1275   785
+longistaminata_w11    eichingeri australiensis    0.150533  7.06932 1.556910e-12  0.045979  3934  2591  1913
+longistaminata_w11   officinalis australiensis    0.134030  7.05400 1.738470e-12  0.041774  3991  2606  1990
+longistaminata_w11     rufipogon  meridionalis    0.248855  6.81968 9.124630e-12  0.095136  1773  1227   738
+longistaminata_w11    rhizomatis australiensis    0.140783  6.76273 1.354190e-11  0.043402  3975  2593  1953
+           barthii    eichingeri australiensis    0.141077  6.63078 3.339220e-11  0.043123  3949  2564  1930
+           barthii   officinalis australiensis    0.126605  6.58310 4.607510e-11  0.038906  4047  2545  1973
+   glumaepatula_A3      punctata    rhizomatis    0.145339  6.44604 1.148090e-10  0.062855  2684  2703  2017
+      meridionalis    eichingeri australiensis    0.139623  6.40134 1.540210e-10  0.042798  4004  2567  1938
+           barthii    rhizomatis australiensis    0.131858  6.39553 1.599940e-10  0.040539  4001  2558  1962
+   glumaepatula_A3   officinalis australiensis    0.113371  6.31770 2.654930e-10  0.035758  3981  2573  2049
+longistaminata_w11      punctata    rhizomatis    0.147956  6.31547 2.693350e-10  0.065168  2628  2766  2053
+longistaminata_w11 australiensis     meyeriana    0.115520  6.25815 3.895690e-10  0.021509 12886  2221  1761
+      meridionalis   officinalis australiensis    0.123341  6.23116 4.629960e-10  0.038579  3995  2582  2015
+longistaminata_w11    glaberrima  meridionalis    0.226478  6.22029 4.962300e-10  0.093191  1596  1297   818
+   glumaepatula_A3      punctata    eichingeri    0.137849  6.18135 6.355440e-10  0.059835  2658  2629  1992
+      meridionalis australiensis     meyeriana    0.110884  6.16889 6.876970e-10  0.020318 12888  2174  1740
+longistaminata_w11      punctata    eichingeri    0.141582  6.15055 7.721620e-10  0.062389  2595  2685  2019
+        glaberrima      punctata    rhizomatis    0.147181  6.13867 8.321610e-10  0.064911  2721  2767  2057
+longistaminata_w11      punctata   officinalis    0.139937  6.10575 1.023180e-09  0.061498  2658  2733  2062
+
+
+==============================
+02.Dsuite_old_topology/old_fixed_topology_Dmin.txt
+==============================
+Columns:
+['P1', 'P2', 'P3', 'Dstatistic', 'Z-score', 'p-value', 'f4-ratio', 'BBAA', 'ABBA', 'BABA']
+Total trios: 560
+Significant trios, abs(Z) > 3: 121
+Proportion: 0.21607142857142858
+Mean D, all: 0.06368785094642858
+Mean absolute D, all: 0.06368785094642858
+Mean D, significant: 0.1135741561983471
+Mean absolute D, significant: 0.1135741561983471
+
+Top 20 by abs(Z):
+                P1            P2            P3  Dstatistic  Z-score      p-value  f4-ratio  BBAA  ABBA  BABA
+longistaminata_w11    eichingeri australiensis    0.150533  7.06932 1.556910e-12  0.045979  3934  2591  1913
+longistaminata_w11   officinalis australiensis    0.134030  7.05400 1.738470e-12  0.041774  3991  2606  1990
+longistaminata_w11    rhizomatis australiensis    0.140783  6.76273 1.354190e-11  0.043402  3975  2593  1953
+           barthii    eichingeri australiensis    0.141077  6.63078 3.339220e-11  0.043123  3949  2564  1930
+           barthii   officinalis australiensis    0.126605  6.58310 4.607510e-11  0.038906  4047  2545  1973
+      meridionalis    eichingeri australiensis    0.139623  6.40134 1.540210e-10  0.042798  4004  2567  1938
+           barthii    rhizomatis australiensis    0.131858  6.39553 1.599940e-10  0.040539  4001  2558  1962
+   glumaepatula_A3   officinalis australiensis    0.113371  6.31770 2.654930e-10  0.035758  3981  2573  2049
+longistaminata_w11 australiensis     meyeriana    0.115520  6.25815 3.895690e-10  0.021509 12886  2221  1761
+      meridionalis   officinalis australiensis    0.123341  6.23116 4.629960e-10  0.038579  3995  2582  2015
+      meridionalis australiensis     meyeriana    0.110884  6.16889 6.876970e-10  0.020318 12888  2174  1740
+      meridionalis    rhizomatis australiensis    0.129350  6.04701 1.475630e-09  0.040212  4030  2580  1989
+   glumaepatula_A3    eichingeri australiensis    0.129360  6.01330 1.817860e-09  0.039989  3930  2558  1972
+longistaminata_w11    rhizomatis     meyeriana    0.110506  6.01053 1.849160e-09  0.017067 14616  1834  1469
+   glumaepatula_A3    rhizomatis australiensis    0.120811  6.00344 1.931850e-09  0.037396  3951  2542  1994
+longistaminata_w11    rhizomatis     granulata    0.107164  5.98290 2.192040e-09  0.016648 14642  1839  1483
+           barthii australiensis     meyeriana    0.103484  5.91187 3.382420e-09  0.018802 12847  2138  1737
+        glaberrima australiensis     meyeriana    0.103893  5.78399 7.294800e-09  0.018895 12908  2141  1738
+            nivara    eichingeri australiensis    0.127773  5.76286 8.270260e-09  0.039334  3919  2542  1966
+   glumaepatula_A3 australiensis     meyeriana    0.102689  5.73279 9.879470e-09  0.018802 12910  2153  1752

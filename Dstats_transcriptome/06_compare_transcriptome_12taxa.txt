@@ -1,0 +1,9 @@
+File: 02.Dsuite_old_topology/old_fixed_topology_Dmin.txt
+Filtered 12-taxon trios: 220
+Significant |Z| > 3: 28
+Percentage: 12.727272727272727
+Mean D all: 0.06724330147727273
+Mean D significant: 0.17234515714285714
+Mean f4-ratio all: 0.011553435047727273
+Mean f4-ratio significant: 0.04026149392857143
+

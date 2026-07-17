@@ -1,0 +1,17 @@
+australiensis	australiensis
+barthii	barthii
+brachyantha	brachyantha
+eichingeri	eichingeri
+glaberrima	glaberrima
+glumaepatula_A3	glumaepatula_A3
+granulata	granulata
+leersia	Outgroup
+longistaminata_w11	longistaminata_w11
+meridionalis	meridionalis
+meyeriana	meyeriana
+nivara	nivara
+officinalis	officinalis
+punctata	punctata
+rhizomatis	rhizomatis
+rufipogon	rufipogon
+sativa	sativa

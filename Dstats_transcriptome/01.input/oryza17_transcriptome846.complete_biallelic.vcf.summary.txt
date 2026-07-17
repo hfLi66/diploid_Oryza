@@ -1,0 +1,31 @@
+Input PHYLIP: ../04.concat/oryza17.singlecopy846.codon.phy
+Input partitions: ../04.concat/oryza17.singlecopy846.codon.partitions.tsv
+Output VCF: 01.input/oryza17_transcriptome846.complete_biallelic.vcf
+Sample number: 17
+Alignment length: 1620738
+
+Samples:
+australiensis
+barthii
+brachyantha
+eichingeri
+glaberrima
+glumaepatula_A3
+granulata
+leersia
+longistaminata_w11
+meridionalis
+meyeriana
+nivara
+officinalis
+punctata
+rhizomatis
+rufipogon
+sativa
+
+Site statistics:
+total_sites	1620738
+skipped_missing_or_ambiguous	797724
+monomorphic	653287
+multiallelic	17131
+biallelic_snps_written	152596
