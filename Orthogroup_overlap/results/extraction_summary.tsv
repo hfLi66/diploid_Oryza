@@ -1,0 +1,14 @@
+code	species	genome_prefix	transcriptome_prefix	genome_proteins	transcriptome_proteins
+BAR	Oryza_barthii	bart	barthii	3973	846
+BRA	Oryza_brachyantha	brac	brachyantha	3973	846
+GLA	Oryza_glaberrima	glab	glaberrima	3973	846
+GLU	Oryza_glumaepatula	glum	glumaepatula_A3	3973	846
+GRA	Oryza_granulata	gran	granulata	3973	846
+LER	Leersia_perrieri	leer	leersia	3973	846
+LON	Oryza_longistaminata	long	longistaminata_w11	3973	846
+MER	Oryza_meridionalis	meri	meridionalis	3973	846
+NIV	Oryza_nivara	niva	nivara	3973	846
+OFF	Oryza_officinalis	offi	officinalis	3973	846
+PUN	Oryza_punctata	punc	punctata	3973	846
+RUF	Oryza_rufipogon	rufi	rufipogon	3973	846
+SAT	Oryza_sativa	sati	sativa	3973	846

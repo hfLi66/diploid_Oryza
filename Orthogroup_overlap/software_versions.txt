@@ -1,0 +1,3 @@
+diamond version 2.2.4
+Python 3.10.4
+conda 25.11.1

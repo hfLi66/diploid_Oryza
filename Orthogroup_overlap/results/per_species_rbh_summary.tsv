@@ -1,0 +1,14 @@
+species_code	species	forward_queries_with_hits	reverse_queries_with_hits	all_rbh	strict_full_length	partial_but_supported	partial_extreme_length	low_confidence
+BAR	Oryza_barthii	546	1251	430	178	83	2	167
+BRA	Oryza_brachyantha	556	1226	423	188	78	3	154
+GLA	Oryza_glaberrima	549	1266	433	193	78	4	158
+GLU	Oryza_glumaepatula	552	1250	436	176	90	4	166
+GRA	Oryza_granulata	549	1273	437	167	73	7	190
+LER	Leersia_perrieri	541	1258	428	139	112	12	165
+LON	Oryza_longistaminata	564	1255	441	168	83	9	181
+MER	Oryza_meridionalis	549	1273	435	172	87	9	167
+NIV	Oryza_nivara	549	1261	434	167	96	6	165
+OFF	Oryza_officinalis	548	1227	436	180	88	5	163
+PUN	Oryza_punctata	560	1250	439	188	83	7	161
+RUF	Oryza_rufipogon	549	1253	435	169	94	4	168
+SAT	Oryza_sativa	540	1197	430	175	75	12	168

@@ -1,0 +1,21 @@
+Strict thresholds
+Minimum amino-acid identity	80.0
+Minimum transcriptome coverage	70.0
+Minimum genome coverage	70.0
+Maximum E-value	1e-10
+Both search directions must have a unique best hit	Yes
+
+Transcriptome orthogroups	846
+Genome orthogroups	3973
+Transcriptome OGs with any strict RBH	270
+Consistent strict mapping supported by at least 1 species	270
+Consistent strict mapping supported by at least 2 species	259
+Consistent strict mapping supported by at least 3 species	237
+Consistent strict mapping supported by at least 5 species	209
+One-to-one consistent mapping supported by at least 2 species	259
+One-to-one consistent mapping supported by at least 3 species	237
+Transcriptome OGs with conflicting strict mappings	0
+Transcriptome OGs without strict support	576
+Unique genome OGs represented in conservative one-to-one mappings	259
+Conservative overlap among transcriptome OGs (%, >=2 species, one-to-one)	30.61
+Conservative overlap among genome OGs (%, >=2 species, one-to-one)	6.52
