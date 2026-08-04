@@ -1,4 +1,4 @@
-# An Integrative Phylogenomic Framework Disentangles Incomplete Lineage Sorting and Introgression in Phylogenetic Discordance among Diploid *Oryza* Species
+# Disentangling ILS and Introgression Contributions to Phylogenetic Discordance in Diploid ***Oryza*** via an Integrative Phylogenomic Framework
 
 This repository contains representative input files, output files, and scripts associated with the phylogenomic analyses of diploid *Oryza* species.
 
@@ -99,7 +99,7 @@ If you use these materials or workflows, please cite:
 
 Li H.-F., Dai S.-F., Fang T.-L., Gao L.-Z.
 
-*An Integrative Phylogenomic Framework Disentangles Incomplete Lineage Sorting and Introgression in Phylogenetic Discordance among Diploid Oryza Species.*
+*Disentangling ILS and Introgression Contributions to Phylogenetic Discordance in Diploid Oryza via an Integrative Phylogenomic Framework.*
 
 *New Phytologist.*
 
